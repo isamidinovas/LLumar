@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, ChevronLeft, ChevronRight, ExternalLink, MapPin } from "lucide-react";
-import logo from "@/assets/luxfil-logo.png";
 import rolls from "@/assets/film-rolls.jpg";
 import studio from "@/assets/studio.jpg";
 import { services } from "@/data/services";
@@ -17,6 +16,7 @@ import { Reveal } from "@/components/site/Reveal";
 import { LuxButton, LuxLink } from "@/components/site/LuxButton";
 import { useConsult } from "@/components/site/ConsultModal";
 import { Map2GIS } from "@/components/site/Map2GIS";
+import { LlumarLogo } from "@/components/site/Wordmark";
 import { useHeroScroll } from "@/hooks/useHeroScroll";
 
 export const Route = createFileRoute("/")({
@@ -185,13 +185,9 @@ function Hero() {
             <p className="eyebrow">Бишкек · Кыргызстан</p>
           </div>
         </HeroReveal>
-        <img
-          src={logo}
-          alt="LUXFIL"
-          width={1007}
-          height={464}
-          className="mt-8 w-[180px] max-w-full md:w-[300px]"
-        />
+        <div className="mt-8">
+          <LlumarLogo className="text-5xl sm:text-6xl md:text-7xl" />
+        </div>
         <h1 className="mt-6 max-w-5xl font-display text-[clamp(2.4rem,8vw,6.5rem)] leading-[0.95] font-medium">
           <HeroReveal progress={progress} start={0.08} end={0.30} y={30}>
             <span className="block">Технологии защиты.</span>
