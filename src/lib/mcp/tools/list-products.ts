@@ -4,7 +4,7 @@ import { z } from "zod";
 export default defineTool({
   name: "list_products",
   title: "Оборудование и расходники",
-  description: "Каталог товаров LUXFIL: инструмент, плёнки, химия, расходники, оборудование.",
+  description: "Каталог товаров LLumar: инструмент, плёнки, химия, расходники, оборудование.",
   inputSchema: {
     category: z.string().optional().describe("Фильтр по категории, например «Инструмент»."),
     query: z.string().optional().describe("Поиск по названию, описанию и тегам."),

@@ -4,7 +4,7 @@ import { z } from "zod";
 export default defineTool({
   name: "list_films",
   title: "Каталог плёнок",
-  description: "Категории защитных и тонировочных плёнок LUXFIL с брендом и технологией.",
+  description: "Категории защитных и тонировочных плёнок LLumar с брендом и технологией.",
   inputSchema: {
     application: z.string().optional().describe("Фильтр по применению, например «Кузов»."),
   },

@@ -56,7 +56,7 @@ const categories = productCategories.filter((c) => c !== "Все");
 const emptyForm = {
   name: "",
   slug: "",
-  brand: "LUXFIL Supply",
+  brand: "LLumar Supply",
   category: categories[0] ?? "Инструмент",
   description: "",
   price: "",
@@ -151,7 +151,7 @@ function AdminPanel() {
           id: editingId ?? "preview",
           slug: form.slug || slugify(form.name) || "preview",
           name: form.name.trim() || "Название товара",
-          brand: form.brand.trim() || "LUXFIL Supply",
+          brand: form.brand.trim() || "LLumar Supply",
           category: form.category,
           description: form.description.trim() || "Краткое описание товара появится здесь.",
           price: form.price.trim() === "" ? null : Number(form.price),
@@ -220,7 +220,7 @@ function AdminPanel() {
     const payload = {
       name: form.name.trim(),
       slug: (form.slug.trim() || slugify(form.name)) || `product-${Date.now()}`,
-      brand: form.brand.trim() || "LUXFIL Supply",
+      brand: form.brand.trim() || "LLumar Supply",
       category: form.category,
       description: form.description.trim(),
       price: form.price.trim() === "" ? null : Number(form.price),

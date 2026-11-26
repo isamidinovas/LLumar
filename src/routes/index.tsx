@@ -22,13 +22,13 @@ import { useHeroScroll } from "@/hooks/useHeroScroll";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "LUXFIL — детейлинг, защитные пленки и оборудование в Бишкеке" },
+      { title: "LLumar — детейлинг, защитные пленки и оборудование в Бишкеке" },
       {
         name: "description",
         content:
-          "Студия детейлинга и поставщик профессиональных пленок, инструмента и материалов. Официальный дистрибьютор LLumar в Кыргызстане.",
+          "Студия детейлинга и поставщик профессиональных пленок, инструмента и материалов. Официальный представитель LLumar в Кыргызстане.",
       },
-      { property: "og:title", content: "LUXFIL — детейлинг и защитные пленки" },
+      { property: "og:title", content: "LLumar — детейлинг и защитные пленки" },
       {
         property: "og:description",
         content: "Защита кузова, тонирование, детейлинг и поставка материалов для студий.",
@@ -268,7 +268,7 @@ function Index() {
               Официальная дистрибуция в Кыргызстане
             </h2>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-              LUXFIL поставляет продукцию LLumar в Кыргызстане: защитные, тонировочные и
+              Поставляем продукцию LLumar в Кыргызстане: защитные, тонировочные и
               архитектурные пленки. Работаем со студиями, мастерами и частными клиентами.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
@@ -355,7 +355,7 @@ function Index() {
       <section className="py-20 md:py-28">
         <div className="shell grid items-center gap-12 md:grid-cols-12">
           <Reveal className="md:col-span-5">
-            <p className="eyebrow mb-5">Почему LUXFIL</p>
+            <p className="eyebrow mb-5">Почему LLumar</p>
             <h2 className="text-3xl leading-tight font-medium sm:text-4xl">
               Студия и снабжение в одной экосистеме
             </h2>

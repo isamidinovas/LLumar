@@ -3,8 +3,8 @@ import { z } from "zod";
 
 export default defineTool({
   name: "list_services",
-  title: "Услуги LUXFIL",
-  description: "Список услуг студии LUXFIL: защита кузова, тонирование, детейлинг и другое.",
+  title: "Услуги LLumar",
+  description: "Список услуг студии LLumar: защита кузова, тонирование, детейлинг и другое.",
   inputSchema: {
     slug: z.string().optional().describe("Слаг конкретной услуги, чтобы вернуть только её."),
   },

@@ -4,7 +4,7 @@ import { z } from "zod";
 export default defineTool({
   name: "list_projects",
   title: "Выполненные работы",
-  description: "Портфолио LUXFIL: автомобиль, услуга, материал и краткое описание работы.",
+  description: "Портфолио LLumar: автомобиль, услуга, материал и краткое описание работы.",
   inputSchema: {
     category: z.string().optional().describe("Фильтр по категории работ, например «Тонирование»."),
   },
