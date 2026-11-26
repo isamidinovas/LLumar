@@ -82,9 +82,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "LUXFIL — детейлинг, пленки и оборудование в Бишкеке" },
+      { title: "LLumar — детейлинг, пленки и оборудование в Бишкеке" },
       { name: "description", content: site.description },
-      { property: "og:site_name", content: "LUXFIL" },
+      { property: "og:site_name", content: "LLumar" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -106,10 +106,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Organization",
-          name: "LUXFIL",
+          name: "LLumar",
           description: site.description,
+          telephone: "+996551035651",
           address: {
             "@type": "PostalAddress",
+            streetAddress: "ул. Анкара, 304",
             addressLocality: "Бишкек",
             addressCountry: "KG",
           },

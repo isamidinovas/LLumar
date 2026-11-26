@@ -11,13 +11,13 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/films/")({
   head: () => ({
     meta: [
-      { title: "Пленки — каталог LUXFIL" },
+      { title: "Пленки — каталог LLumar" },
       {
         name: "description",
         content:
           "Защитные, тонировочные и архитектурные пленки LLumar: подбор по применению и технологии.",
       },
-      { property: "og:title", content: "Каталог пленок LUXFIL" },
+      { property: "og:title", content: "Каталог пленок LLumar" },
       {
         property: "og:description",
         content: "Пленки для кузова, стекол автомобиля и архитектурного остекления.",

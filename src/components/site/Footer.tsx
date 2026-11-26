@@ -43,7 +43,13 @@ export function Footer() {
               </a>
             </li>
             <li>{site.address}</li>
-            <li>{site.hours}</li>
+            <li>
+              <ul className="grid gap-1">
+                {site.hoursLines.map((line) => (
+                  <li key={line}>{line}</li>
+                ))}
+              </ul>
+            </li>
           </ul>
           <div className="mt-6 flex gap-5 text-xs tracking-[0.14em] uppercase">
             <a href={site.whatsapp} className="text-muted-foreground hover:text-primary">

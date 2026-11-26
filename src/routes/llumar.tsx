@@ -11,13 +11,13 @@ import { useConsult } from "@/components/site/ConsultModal";
 export const Route = createFileRoute("/llumar")({
   head: () => ({
     meta: [
-      { title: "LLumar в Кыргызстане — LUXFIL" },
+      { title: "LLumar в Кыргызстане" },
       {
         name: "description",
         content:
-          "LUXFIL — официальный дистрибьютор LLumar в Кыргызстане: защитные, тонировочные и архитектурные пленки.",
+          "Официальный дистрибьютор LLumar в Кыргызстане: защитные, тонировочные и архитектурные пленки.",
       },
-      { property: "og:title", content: "LLumar в Кыргызстане — LUXFIL" },
+      { property: "og:title", content: "LLumar в Кыргызстане" },
       {
         property: "og:description",
         content: "Официальная дистрибуция пленок LLumar для студий и частных клиентов.",
@@ -38,7 +38,7 @@ function LlumarPage() {
       <PageHeader
         eyebrow="Дистрибуция"
         title="LLumar в Кыргызстане"
-        description="LUXFIL представляет продукцию LLumar в Кыргызстане и поставляет её студиям, мастерам и частным клиентам."
+        description="Представляем продукцию LLumar в Кыргызстане и поставляем её студиям, мастерам и частным клиентам."
       />
 
       <section className="py-16 md:py-24">

@@ -36,12 +36,12 @@ export const Route = createFileRoute("/admin/")({
   ssr: false,
   head: () => ({
     meta: [
-      { title: "Панель администрации — LUXFIL" },
+      { title: "Панель администрации — LLumar" },
       {
         name: "description",
-        content: "Управление карточками товаров, ценами и наличием в каталоге LUXFIL.",
+        content: "Управление карточками товаров, ценами и наличием в каталоге LLumar.",
       },
-      { property: "og:title", content: "Панель администрации LUXFIL" },
+      { property: "og:title", content: "Панель администрации LLumar" },
       { property: "og:description", content: "Добавление товаров и назначение цен." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -300,7 +300,7 @@ function AdminPanel() {
     <div className="mx-auto w-full max-w-6xl px-6 py-12 md:py-16">
       <header className="flex flex-wrap items-end justify-between gap-4 border-b border-border pb-6">
         <div>
-          <p className="text-xs tracking-[0.18em] text-muted-foreground uppercase">LUXFIL</p>
+          <p className="text-xs tracking-[0.18em] text-muted-foreground uppercase">LLumar</p>
           <h1 className="mt-2 font-display text-3xl text-foreground">Панель управления</h1>
           <p className="mt-2 text-sm text-muted-foreground">
             Каталог, содержимое сайта и настройки аккаунта администратора.

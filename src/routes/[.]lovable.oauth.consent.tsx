@@ -87,7 +87,7 @@ function Consent() {
     <main className="shell flex min-h-screen items-center py-24">
       <div className="w-full max-w-lg">
         <p className="eyebrow mb-4">Подключение</p>
-        <h1 className="font-display text-3xl font-medium">Подключить {clientName} к LUXFIL</h1>
+        <h1 className="font-display text-3xl font-medium">Подключить {clientName} к LLumar</h1>
         <p className="mt-4 text-sm text-muted-foreground">
           {clientName} сможет вызывать инструменты этого приложения от вашего имени, пока вы вошли в
           аккаунт.

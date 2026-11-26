@@ -9,13 +9,13 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/projects/")({
   head: () => ({
     meta: [
-      { title: "Работы — LUXFIL" },
+      { title: "Работы — LLumar" },
       {
         name: "description",
         content: "Примеры работ: защита кузова пленкой, тонирование, детейлинг и работа с салоном.",
       },
-      { property: "og:title", content: "Работы LUXFIL" },
-      { property: "og:description", content: "Портфолио проектов студии LUXFIL." },
+      { property: "og:title", content: "Работы LLumar" },
+      { property: "og:description", content: "Портфолио проектов студии LLumar." },
       { property: "og:url", content: "/projects" },
     ],
     links: [{ rel: "canonical", href: "/projects" }],

@@ -13,7 +13,7 @@ export default defineMcp({
   title: "21st Dev API Setup",
   version: "0.1.0",
   instructions:
-    "Инструменты сайта LUXFIL (детейлинг, плёнки, оборудование, Бишкек). Используйте list_services, list_films, list_products, list_projects и get_company_info для получения данных каталога и контактов.",
+    "Инструменты сайта LLumar (детейлинг, плёнки, оборудование, Бишкек). Используйте list_services, list_films, list_products, list_projects и get_company_info для получения данных каталога и контактов.",
   auth: auth.oauth.issuer({
     issuer: `https://${projectRef}.supabase.co/auth/v1`,
     acceptedAudiences: "authenticated",

@@ -9,13 +9,13 @@ import { useConsult } from "@/components/site/ConsultModal";
 export const Route = createFileRoute("/services/")({
   head: () => ({
     meta: [
-      { title: "Услуги — LUXFIL" },
+      { title: "Услуги — LLumar" },
       {
         name: "description",
         content:
           "Защита кузова пленкой, тонирование, детейлинг, работа с салоном и поставка материалов в Бишкеке.",
       },
-      { property: "og:title", content: "Услуги LUXFIL" },
+      { property: "og:title", content: "Услуги LLumar" },
       {
         property: "og:description",
         content: "Полный цикл работ по защите и обслуживанию автомобиля.",

@@ -17,15 +17,15 @@ import { useConsult } from "@/components/site/ConsultModal";
 export const Route = createFileRoute("/products/$slug")({
   head: ({ params }) => ({
     meta: [
-      { title: `Товар — LUXFIL` },
+      { title: `Товар — LLumar` },
       {
         name: "description",
-        content: "Позиция каталога LUXFIL: инструмент, химия и материалы для детейлинга.",
+        content: "Позиция каталога LLumar: инструмент, химия и материалы для детейлинга.",
       },
-      { property: "og:title", content: "Товар каталога — LUXFIL" },
+      { property: "og:title", content: "Товар каталога — LLumar" },
       {
         property: "og:description",
-        content: "Позиция каталога LUXFIL: инструмент, химия и материалы для детейлинга.",
+        content: "Позиция каталога LLumar: инструмент, химия и материалы для детейлинга.",
       },
       { property: "og:type", content: "product" },
       { property: "og:url", content: `/products/${params.slug}` },

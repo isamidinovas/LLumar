@@ -19,15 +19,15 @@ export const Route = createFileRoute("/films/$slug")({
   head: ({ loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "Линейка не найдена — LUXFIL" }, { name: "robots", content: "noindex" }],
+        meta: [{ title: "Линейка не найдена — LLumar" }, { name: "robots", content: "noindex" }],
       };
     }
     const { film } = loaderData;
     return {
       meta: [
-        { title: `${film.title} — пленки LUXFIL` },
+        { title: `${film.title} — пленки LLumar` },
         { name: "description", content: film.description },
-        { property: "og:title", content: `${film.title} — пленки LUXFIL` },
+        { property: "og:title", content: `${film.title} — пленки LLumar` },
         { property: "og:description", content: film.description },
       ],
     };

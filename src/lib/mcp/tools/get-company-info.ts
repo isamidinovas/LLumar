@@ -3,7 +3,7 @@ import { defineTool } from "@lovable.dev/mcp-js";
 export default defineTool({
   name: "get_company_info",
   title: "Контакты и информация о компании",
-  description: "Контакты LUXFIL: телефон, email, адрес, часы работы и мессенджеры.",
+  description: "Контакты LLumar: телефон, email, адрес, часы работы и мессенджеры.",
   inputSchema: {},
   annotations: { readOnlyHint: true, idempotentHint: true, openWorldHint: false },
   handler: async (_input, ctx) => {

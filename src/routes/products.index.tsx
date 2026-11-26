@@ -13,13 +13,13 @@ import { fetchPublishedProducts, rowToProduct } from "@/lib/adminProducts";
 export const Route = createFileRoute("/products/")({
   head: () => ({
     meta: [
-      { title: "Профессиональное оборудование и материалы — LUXFIL" },
+      { title: "Профессиональное оборудование и материалы — LLumar" },
       {
         name: "description",
         content:
           "Каталог инструмента, химии, расходников и оборудования для монтажа пленки и детейлинга.",
       },
-      { property: "og:title", content: "Оборудование и материалы — LUXFIL" },
+      { property: "og:title", content: "Оборудование и материалы — LLumar" },
       {
         property: "og:description",
         content: "Ракели, ножи, химия, расходники и оборудование для профессиональных студий.",

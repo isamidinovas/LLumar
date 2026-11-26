@@ -6,12 +6,12 @@ export const Route = createFileRoute("/admin/login")({
   ssr: false,
   head: () => ({
     meta: [
-      { title: "Вход для администрации — LUXFIL" },
+      { title: "Вход для администрации — LLumar" },
       {
         name: "description",
-        content: "Панель управления каталогом LUXFIL: вход для сотрудников студии детейлинга.",
+        content: "Панель управления каталогом LLumar: вход для сотрудников студии детейлинга.",
       },
-      { property: "og:title", content: "Вход для администрации LUXFIL" },
+      { property: "og:title", content: "Вход для администрации LLumar" },
       { property: "og:description", content: "Управление карточками товаров и ценами." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -62,7 +62,7 @@ function AdminLogin() {
   return (
     <div className="flex min-h-screen items-center justify-center px-6 py-16">
       <div className="w-full max-w-md rounded-lg border border-border bg-card p-8 shadow-sm">
-        <p className="text-xs tracking-[0.18em] text-muted-foreground uppercase">LUXFIL</p>
+        <p className="text-xs tracking-[0.18em] text-muted-foreground uppercase">LLumar</p>
         <h1 className="mt-3 font-display text-2xl text-foreground">
           {mode === "signin" ? "Вход для администрации" : "Регистрация сотрудника"}
         </h1>

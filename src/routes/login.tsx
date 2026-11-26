@@ -14,13 +14,13 @@ export const Route = createFileRoute("/login")({
   ssr: false,
   head: () => ({
     meta: [
-      { title: "Вход — LUXFIL" },
+      { title: "Вход — LLumar" },
       {
         name: "description",
-        content: "Вход в аккаунт LUXFIL для подключения внешних AI-клиентов к данным компании.",
+        content: "Вход в аккаунт LLumar для подключения внешних AI-клиентов к данным компании.",
       },
-      { property: "og:title", content: "Вход в аккаунт LUXFIL" },
-      { property: "og:description", content: "Авторизация для доступа к интеграциям LUXFIL." },
+      { property: "og:title", content: "Вход в аккаунт LLumar" },
+      { property: "og:description", content: "Авторизация для доступа к интеграциям LLumar." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -73,7 +73,7 @@ function LoginPage() {
       <PageHeader
         eyebrow="Аккаунт"
         title={mode === "signin" ? "Вход" : "Регистрация"}
-        description="Нужен для подключения внешних AI-клиентов к данным LUXFIL."
+        description="Нужен для подключения внешних AI-клиентов к данным LLumar."
       />
       <section className="py-16 md:py-24">
         <div className="shell max-w-md">

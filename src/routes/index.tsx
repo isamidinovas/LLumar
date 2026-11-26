@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, ChevronLeft, ChevronRight, ExternalLink, MapPin } from "lucide-react";
-import logo from "@/assets/luxfil-logo.png.asset.json";
+import logo from "@/assets/luxfil-logo.png";
 import rolls from "@/assets/film-rolls.jpg";
 import studio from "@/assets/studio.jpg";
 import { services } from "@/data/services";
@@ -186,7 +186,7 @@ function Hero() {
           </div>
         </HeroReveal>
         <img
-          src={logo.url}
+          src={logo}
           alt="LUXFIL"
           width={1007}
           height={464}

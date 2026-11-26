@@ -1,15 +1,19 @@
 export const site = {
-  name: "LUXFIL",
+  name: "LLumar",
   tagline: "Детейлинг, профессиональные пленки и оборудование",
   description:
-    "LUXFIL — студия детейлинга и поставщик профессиональных пленок и оборудования в Кыргызстане. Официальный дистрибьютор LLumar.",
-  // Замените плейсхолдеры на реальные контакты — они подставятся по всему сайту.
-  phone: "+996 (077) 000-4873",
-  phoneHref: "tel:+996770004873",
+    "LLumar — студия детейлинга и поставщик профессиональных пленок и оборудования в Кыргызстане.",
+  phone: "+996 (551) 035-651",
+  phoneHref: "tel:+996551035651",
   email: "info@luxfil.kg",
-  address: "г. Бишкек, ул. Максима Горького, 150",
-  hours: "Пн — Сб, 09:00 — 19:00",
-  whatsapp: "http://wa.me/996777937308",
+  address: "г. Бишкек, ул. Анкара, 304",
+  hours: "Пн — Пт: 09:00 — 19:00, Сб: 09:00 — 14:00, Вс: выходной",
+  hoursLines: [
+    "Пн — Пт: 09:00 — 19:00",
+    "Сб: 09:00 — 14:00",
+    "Вс: выходной",
+  ],
+  whatsapp: "https://wa.me/996551035651",
   telegram: "https://t.me/luxfil",
   instagram: "https://www.instagram.com/luxfil_kg?igsh=MXhncGh0cDM1OTE1eQ==",
   map: "https://www.openstreetmap.org/export/embed.html?bbox=74.565%2C42.863%2C74.585%2C42.873&layer=mapnik&marker=42.868%2C74.575",

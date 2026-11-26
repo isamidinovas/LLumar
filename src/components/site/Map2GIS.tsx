@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
-// ул. Максима Горького, 150 — координаты из карточки 2GIS
-const CENTER: [number, number] = [42.856873, 74.602358];
+// ул. Анкара, 304 — координаты из карточки 2GIS
+const CENTER: [number, number] = [42.856991, 74.602344];
 const ZOOM = 17;
 
 export function Map2GIS() {

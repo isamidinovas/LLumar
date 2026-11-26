@@ -8,13 +8,13 @@ import { LuxLink } from "@/components/site/LuxButton";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "О компании — LUXFIL" },
+      { title: "О компании — LLumar" },
       {
         name: "description",
         content:
-          "LUXFIL — детейлинг-студия и поставщик профессиональных пленок и оборудования в Кыргызстане.",
+          "LLumar — детейлинг-студия и поставщик профессиональных пленок и оборудования в Кыргызстане.",
       },
-      { property: "og:title", content: "О компании LUXFIL" },
+      { property: "og:title", content: "О компании LLumar" },
       {
         property: "og:description",
         content: "Студия детейлинга и снабжение профессионалов в одной экосистеме.",
@@ -46,7 +46,7 @@ function AboutPage() {
     <>
       <PageHeader
         eyebrow="О компании"
-        title="LUXFIL"
+        title="LLumar"
         description="Мы работаем с автомобилями и снабжаем профессионалов материалами — эти два направления усиливают друг друга."
       />
 
@@ -54,7 +54,7 @@ function AboutPage() {
         <div className="shell grid gap-12 md:grid-cols-12">
           <Reveal className="md:col-span-7">
             <div className="media-zoom border border-border">
-              <img src={studio} alt="Студия LUXFIL" loading="lazy" className="size-full object-cover" />
+              <img src={studio} alt="Студия LLumar" loading="lazy" className="size-full object-cover" />
             </div>
           </Reveal>
           <Reveal className="md:col-span-5" delay={80}>

@@ -8,12 +8,12 @@ import { site } from "@/lib/site";
 export const Route = createFileRoute("/contacts")({
   head: () => ({
     meta: [
-      { title: "Контакты — LUXFIL" },
+      { title: "Контакты — LLumar" },
       {
         name: "description",
-        content: "Связаться с LUXFIL: телефон, WhatsApp, Telegram, адрес студии в Бишкеке.",
+        content: "Связаться с LLumar: телефон, WhatsApp, Telegram, адрес студии в Бишкеке.",
       },
-      { property: "og:title", content: "Контакты LUXFIL" },
+      { property: "og:title", content: "Контакты LLumar" },
       { property: "og:description", content: "Телефон, мессенджеры, адрес и часы работы." },
       { property: "og:url", content: "/contacts" },
     ],
@@ -60,7 +60,11 @@ function ContactsPage() {
               </div>
               <div className="hairline pt-5">
                 <dt className="eyebrow">Часы работы</dt>
-                <dd className="mt-2 text-lg">{site.hours}</dd>
+                <dd className="mt-2 grid gap-1 text-lg">
+                  {site.hoursLines.map((line) => (
+                    <span key={line}>{line}</span>
+                  ))}
+                </dd>
               </div>
               <div className="hairline flex gap-5 pt-5 text-xs tracking-[0.14em] uppercase">
                 <a href={site.whatsapp} className="text-muted-foreground hover:text-primary">
@@ -74,9 +78,6 @@ function ContactsPage() {
                 </a>
               </div>
             </dl>
-            <p className="mt-8 text-xs text-muted-foreground">
-              Контактные данные указаны предварительно — пришлите актуальные, и мы их обновим.
-            </p>
           </Reveal>
 
           <Reveal className="md:col-span-7" delay={80}>

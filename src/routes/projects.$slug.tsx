@@ -14,12 +14,12 @@ export const Route = createFileRoute("/projects/$slug")({
   },
   head: ({ loaderData, params }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Проект недоступен — LUXFIL" }, { name: "robots", content: "noindex" }] };
+      return { meta: [{ title: "Проект недоступен — LLumar" }, { name: "robots", content: "noindex" }] };
     }
     const { project } = loaderData;
     return {
       meta: [
-        { title: `${project.vehicle} — ${project.service} | LUXFIL` },
+        { title: `${project.vehicle} — ${project.service} | LLumar` },
         { name: "description", content: project.summary },
         { property: "og:title", content: `${project.vehicle} — ${project.service}` },
         { property: "og:description", content: project.summary },
